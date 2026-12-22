@@ -40,46 +40,44 @@ export default function Backlinks() {
 
 {/*  */}
 
-<a href="https://makerpocket.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://makerpocket.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on makerpocket.com</a>
 
-<a href="https://buildfinds.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://buildfinds.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on buildfinds.com</a>
 
-<a href="https://saashunt.best/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://saashunt.best/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on saashunt.best</a>
 
-<a href="https://smolhunt.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://smolhunt.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smolhunt.com</a>
 
-<a href="https://devhub.best/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://devhub.best/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on devhub.best</a>
 
-<a href="https://smollaunchpad.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://smollaunchpad.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smollaunchpad.com</a>
 
-<a href="https://smolsaas.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer">
-</a>
-<a href="https://smollist.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://smolsaas.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smolsaas.com</a>
+<a href="https://smollist.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smollist.com</a>
 
-<a href="https://lookingfortools.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://lookingfortools.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on lookingfortools.com</a>
 
-<a href="https://shipthing.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer">
-</a>
+<a href="https://shipthing.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on shipthing.com</a>
 
-<a href="https://smolstartup.com/projects/rewritemate-ai-keyboard-3249?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://smolstartup.com/projects/rewritemate-ai-keyboard-3249?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smolstartup.com</a>
 
-<a href="https://theresatoolfor.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://theresatoolfor.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on theresatoolfor.com</a>
 {/* progress */}
 
 
-<a href="https://smolspot.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://smolspot.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smolspot.com</a>
 
-<a href="https://supalaun.ch/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://supalaun.ch/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on supalaun.ch</a>
 
-<a href="https://linksalad.me/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://linksalad.me/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on linksalad.me</a>
 
-<a href="https://findtoolfor.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://findtoolfor.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on findtoolfor.com</a>
 
-<a href="https://discovernewtools.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://discovernewtools.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on discovernewtools.com</a>
 
-<a href="https://smolshow.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://smolshow.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on smolshow.com</a>
 
-<a href="https://devtoolsdir.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
+<a href="https://devtoolsdir.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on devtoolsdir.com</a>
 
 
     <a href="https://uneed.best/tool/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on uneed.best</a>
