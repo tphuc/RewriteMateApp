@@ -82,6 +82,24 @@ export default function Backlinks() {
 <a href="https://devtoolsdir.com/projects/rewritemate-ai-keyboard?utm_source=badge" target="_blank" rel="noopener noreferrer"></a>
 
 
+    <a href="https://uneed.best/tool/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on uneed.best</a>
+
+<a href="https://fazier.com/launches/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on fazier.com</a>
+
+<a href="https://microlaunch.net" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on microlaunch.net</a>
+
+<a href="https://tinylaunch.com" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on tinylaunch.com</a>
+
+<a href="https://launchigniter.com/product/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on launchigniter.com</a>
+
+<a href="https://peerpush.net" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on peerpush.net</a>
+
+<a href="https://toolfame.com/item/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on toolfame.com</a>
+
+<a href="https://saasfame.com/item/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on saasfame.com</a>
+
+<a href="https://openhunts.com/projects/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on openhunts.com</a>
+
     </div>
   );
 }
