@@ -24,7 +24,7 @@ const features = [
   { name: "iOS keyboard extension", rewritemate: true, apple: false },
   { name: "Works in any iOS app", rewritemate: true, apple: false },
   { name: "Privacy-first (on-device processing)", rewritemate: false, apple: true },
-  { name: "Privacy-first (no data stored)", rewritemate: true, apple: false },
+  { name: "Your writing is not stored by RewriteMate", rewritemate: true, apple: false },
   { name: "Cross-device sync", rewritemate: true, apple: true },
   { name: "Free tier available", rewritemate: true, apple: true },
 ];

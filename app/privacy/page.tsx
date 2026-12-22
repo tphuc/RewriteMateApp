@@ -5,9 +5,8 @@ export default function Page() {
     <div className="flex justify-center px-4 py-16">
         
       <div className="prose dark:prose-invert py-20 max-w-3xl">
-      <p>Last updated: November 24, 2025</p>
+      <p>Last updated: December 23, 2026</p>
         <h1>Privacy Policy</h1>
-   
 
         <p>
           RewriteMate (“we”, “us”, or “our”) is committed to protecting your
@@ -16,92 +15,72 @@ export default function Page() {
         </p>
 
         <p>
-          RewriteMate is designed with privacy-first principles, collecting only
-          the minimum information necessary to operate the service. We do not
-          collect your text inputs, documents, or content processed inside the
-          app. We do not store or retain personal data beyond what is required
-          for authentication and subscription management.
+          In short: we keep the account and subscription details needed to give
+          you what you paid for. We do not store or cache the text you write,
+          your requests, or the AI replies on our servers.
         </p>
 
-        <h2>1. Information We Collect</h2>
+        <h2>1. Information We Store</h2>
 
-        <h3>1.1 Authentication Information</h3>
-        <p>
-          If the App includes an account system, we may process:
-        </p>
+        <h3>1.1 Account</h3>
+        <p>When you sign in, we store:</p>
         <ul>
-          <li>Email address</li>
-          <li>Authentication provider identifier (e.g., Apple ID token)</li>
+          <li>Your email address</li>
+          <li>Your sign-in identifier (for example, from Sign in with Apple)</li>
+          <li>Your name and profile picture, if your sign-in provider shares them</li>
+        </ul>
+        <p>We do not receive your Apple ID password.</p>
+
+        <h3>1.2 Subscription and Usage Allowance</h3>
+        <p>To track your plan and how much of it you have used, we store:</p>
+        <ul>
+          <li>Your plan, its status and renewal or expiry date</li>
+          <li>Purchase records we receive from Apple through our subscription provider, or from our web payment provider</li>
+          <li>How many rewrites are left in your allowance and when it was last used</li>
         </ul>
         <p>
-          This data is used solely to allow you to sign in, maintain your
-          account, and sync your purchase entitlements. We do not store
-          passwords and do not receive your Apple ID credentials.
+          We never receive your full payment card number. For web purchases, our
+          payment provider may share the card brand and last four digits.
         </p>
 
-        <h3>1.2 Subscription Information</h3>
-        <p>To validate premium access, we may receive:</p>
+        <h3>1.3 What We Do Not Store</h3>
         <ul>
-          <li>Anonymous App Store transaction identifier</li>
-          <li>Subscription status (active, expired, renewal date)</li>
-          <li>Product identifier (monthly, yearly, etc.)</li>
-        </ul>
-        <p>
-          We do not receive your name, address, payment card details, or
-          purchase history outside this app.
-        </p>
-
-        <h3>We do NOT collect:</h3>
-        <ul>
-          <li>Text you write, paste, load, or generate</li>
-          <li>Personal documents</li>
-          <li>Usage logs of your writing</li>
-          <li>Device identifiers (IDFA)</li>
-          <li>Location data</li>
-          <li>Contacts, photos, or files on your device</li>
+          <li>Text you type, paste, select or generate</li>
+          <li>Your requests to the AI or its replies</li>
+          <li>Your documents, contacts, photos or files</li>
+          <li>Your location or advertising identifier (IDFA)</li>
         </ul>
 
-        <h2>2. Zero Data Retention</h2>
+        <h2>2. How We Use This Information</h2>
         <p>
-          RewriteMate does not store your text or writing inputs on servers. All
-          rewriting actions occur ephemerally, meaning data is processed only in
-          memory and then discarded.
-        </p>
-        <p>We retain:</p>
-        <ul>
-          <li>0% of user-generated text</li>
-          <li>0% of behavioral analytics</li>
-          <li>0% of writing history on servers</li>
-        </ul>
-
-        <p>
-          Authentication and subscription data may be stored only as long as
-          necessary to maintain your account and fulfill legal or payment
-          obligations.
+          Only to sign you in, give you access to your subscription and
+          allowance, send sign-in codes, prevent misuse, answer your requests and
+          meet legal obligations. We do not use it for advertising or profiling.
         </p>
 
-        <h2>3. How We Use Your Information</h2>
-        <p>We use the minimal collected data strictly to:</p>
-        <ul>
-          <li>Authenticate you into the app</li>
-          <li>Maintain subscription access</li>
-          <li>Prevent fraud or misuse</li>
-          <li>Comply with legal obligations</li>
-          <li>Improve reliability (e.g., Apple crash logs)</li>
-        </ul>
-        <p>We do not use your data for advertising or profiling.</p>
-
-        <h2>4. AI Processing</h2>
+        <h2>3. AI Processing</h2>
         <p>
-          RewriteMate uses external AI services for rewriting features.
+          When you ask for a rewrite, translation or other AI action, the text
+          for that request is sent to an external AI provider, either through our
+          server or directly from the App. Nothing is sent until you ask.
         </p>
         <ul>
-          <li>We do not send personal data by default.</li>
+          <li>Providers we use include Google, OpenAI, Anthropic and xAI.</li>
+          <li>We do not store or cache the text or the reply on our servers.</li>
           <li>
-            AI processing occurs only on the text you submit at that moment.
+            The provider handles the text under its own API terms, which may
+            allow it to keep data for a limited time, for example to detect
+            abuse.
           </li>
-          <li>AI providers do not retain or train on your data.</li>
+          <li>Do not submit information you are not allowed to share with such a service.</li>
         </ul>
+
+        <h2>4. Server Logs</h2>
+        <p>
+          Our servers keep ordinary technical logs, such as the time and address
+          of a request and errors, to keep the service working. They are not
+          meant to contain your writing.
+        </p>
 
         <h2>5. GDPR Compliance (EU/EEA Users)</h2>
         <p>RewriteMate acts as the Data Controller for minimal data collected.</p>
@@ -133,23 +112,22 @@ export default function Page() {
 
         <h2>6. Data Sharing</h2>
         <p>
-          We do not sell or rent your data. We may share minimal information
-          with:
+          We do not sell or rent your data. We share only what is needed with the
+          services that run the App:
         </p>
         <ul>
-          <li>Apple App Store (subscription validation)</li>
-          <li>Authentication providers</li>
-          <li>AI providers (temporary processing)</li>
-          <li>Crash reporting tools (optional, anonymous)</li>
+          <li>Apple and Google (sign-in and purchases)</li>
+          <li>RevenueCat and Lemon Squeezy (subscription management)</li>
+          <li>Loops (sending sign-in codes by email)</li>
+          <li>AI providers (the text of the request you make)</li>
+          <li>Our hosting and database providers</li>
         </ul>
 
-        <h2>7. Data Storage, Security, & Transfers</h2>
+        <h2>7. Data Storage, Security, &amp; Transfers</h2>
         <ul>
-          <li>Data encrypted in transit (HTTPS/TLS)</li>
-          <li>No long-term storage of user content</li>
-          <li>
-            Any transfers follow GDPR safeguards (e.g., SCCs)
-          </li>
+          <li>Data is encrypted in transit (HTTPS/TLS)</li>
+          <li>Account and subscription data is kept while your account is open and as long as payment or legal obligations require</li>
+          <li>Any international transfers follow GDPR safeguards (e.g., SCCs)</li>
         </ul>
 
         <h2>8. Children’s Privacy</h2>

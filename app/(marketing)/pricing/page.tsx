@@ -107,7 +107,7 @@ const compareFeatures = [
   { feature: "Prompt Playground", free: "✓", pro: "✓" },
   { feature: "Writing History", free: "✓", pro: "✓" },
   { feature: "macOS & iOS support", free: "✓", pro: "✓" },
-  { feature: "Privacy-first (zero data retention)", free: "✓", pro: "✓" },
+  { feature: "Your writing is not stored", free: "✓", pro: "✓" },
 ];
 
 export default function PricingPage() {

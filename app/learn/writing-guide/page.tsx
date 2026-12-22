@@ -168,7 +168,7 @@ export default function WritingGuide() {
           <div className="rounded-xl bg-secondary p-5">
             <h3 className="font-semibold text-sm">Total Privacy Assurance</h3>
             <p className="text-sm text-muted-foreground mt-2">
-              Process text entirely on-demand. Zero backend data collection or message retention, keeping sensitive client interactions fully protected.
+              Process text entirely on-demand. Your messages are not stored or cached on our servers.
             </p>
           </div>
         </div>

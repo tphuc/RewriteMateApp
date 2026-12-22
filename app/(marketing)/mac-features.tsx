@@ -98,7 +98,7 @@ export default function IOSFeatures() {
                        Privacy by design
                        </p>
                        <p className="text-md md:text-lg text-center max-w-md mx-auto text-muted-foreground font-medium tracking-tight">
-                       Your text is processed only when you choose to rewrite. Zero data collection.
+                       Your text is processed only when you choose to rewrite. We do not store it on our servers.
                        </p>
                    </div>
                    <div className="flex items-center justify-center">

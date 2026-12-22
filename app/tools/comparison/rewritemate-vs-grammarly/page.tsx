@@ -21,7 +21,7 @@ const features = [
   { name: "System-wide on macOS", rewritemate: true, grammarly: false },
   { name: "iOS keyboard extension", rewritemate: true, grammarly: true },
   { name: "Custom rewrite instructions", rewritemate: true, grammarly: false },
-  { name: "Privacy-first (zero data stored)", rewritemate: true, grammarly: false },
+  { name: "Your writing is not stored", rewritemate: true, grammarly: false },
   { name: "Grammar & spell check", rewritemate: false, grammarly: true },
   { name: "Free tier available", rewritemate: true, grammarly: true },
   { name: "Works offline", rewritemate: false, grammarly: false },
