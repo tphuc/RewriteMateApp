@@ -110,6 +110,14 @@ export default function Backlinks() {
 
 <a href="https://sumodir.com" target="_blank" rel="dofollow" data-badge="sumodir.com"><img src="https://sumodir.com/badge.png" alt="Featured on SumoDir" style={{ height: 32, width: "auto" }} /></a>
 
+    <a href="https://toolscout.ai/tool/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on toolscout.ai</a>
+
+<a href="https://greateststartups.com/products/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on greateststartups.com</a>
+
+<a href="https://shipstry.com" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on shipstry.com</a>
+
+<a href="https://www.betterlaunch.co/product/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on betterlaunch.co</a>
+
     </div>
   );
 }
