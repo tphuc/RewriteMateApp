@@ -118,6 +118,12 @@ export default function Backlinks() {
 
 <a href="https://www.betterlaunch.co/product/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on betterlaunch.co</a>
 
+    <a href="https://scrolllaunch.com/products/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on scrolllaunch.com</a>
+
+<a href="https://indieappcatalog.com" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on indieappcatalog.com</a>
+
+<a href="https://firsto.co/projects/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on firsto.co</a>
+
     </div>
   );
 }
