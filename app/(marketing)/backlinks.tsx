@@ -124,6 +124,8 @@ export default function Backlinks() {
 
 <a href="https://firsto.co/projects/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on firsto.co</a>
 
+    <a href="https://www.appgeolist.com/app/rewritemate-ai-keyboard.html" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on appgeolist.com</a>
+
     </div>
   );
 }
