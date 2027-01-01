@@ -126,6 +126,10 @@ export default function Backlinks() {
 
     <a href="https://www.appgeolist.com/app/rewritemate-ai-keyboard.html" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on appgeolist.com</a>
 
+    <a href="https://spotstartups.com/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on spotstartups.com</a>
+
+<a href="https://letslaunch.today/product/rewritemate-ai-keyboard" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground">Listed on letslaunch.today</a>
+
     </div>
   );
 }
